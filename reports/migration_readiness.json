@@ -1,0 +1,13 @@
+{
+  "cpu_tests": {
+    "tests": 58,
+    "failures_or_errors": 0
+  },
+  "historical_run_identity_preserved": true,
+  "all_six_input_hashes_preserved": true,
+  "pilot_destination_gpu_parameter_checked": true,
+  "source_gpu_wait_processes_stopped": true,
+  "real_gpu_inference_tested": false,
+  "new_server_gpu_tested": false,
+  "verified_at": 1797233778.2254987
+}

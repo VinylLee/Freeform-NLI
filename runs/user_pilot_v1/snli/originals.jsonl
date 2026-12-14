@@ -1,0 +1,3 @@
+{"hypothesis":"A group of people are riding a roller coaster.","is_syn":false,"label":0,"mr_id":"none","mr_type":"inv","pair_id":0,"premise":"A group of people riding a yellow roller coaster.","weight":1.0}
+{"hypothesis":"The man is at a sales conference.","is_syn":false,"label":1,"mr_id":"none","mr_type":"inv","pair_id":1,"premise":"A man is giving a presentation in front of a crowd.","weight":1.0}
+{"hypothesis":"A man holding a blue backpack, reading the paper, and a woman wearing a black coat wait for their train.","is_syn":false,"label":0,"mr_id":"none","mr_type":"inv","pair_id":0,"premise":"A man holding a blue backpack, reading the paper, and a woman wearing a black coat wait for their train.","weight":0.01}

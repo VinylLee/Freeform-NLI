@@ -1,0 +1,41 @@
+{
+  "jobs": [
+    {
+      "id": "snli",
+      "mode": "three_way",
+      "inputs": [
+        {
+          "path": "snli_labeled.jsonl",
+          "role": "labeled"
+        },
+        {
+          "path": "snli_unlabeled.jsonl",
+          "role": "unlabeled"
+        }
+      ],
+      "label_map": {
+        "0": "entailment",
+        "1": "neutral",
+        "2": "contradiction"
+      },
+      "per_label": 2,
+      "seed": 42
+    },
+    {
+      "id": "rte",
+      "mode": "binary",
+      "inputs": [
+        {
+          "path": "rte_labeled.jsonl",
+          "role": "labeled"
+        }
+      ],
+      "label_map": {
+        "0": "entailment",
+        "1": "not_entailment"
+      },
+      "per_label": 2,
+      "seed": 42
+    }
+  ]
+}

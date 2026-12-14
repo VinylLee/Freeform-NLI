@@ -1,0 +1,8 @@
+{
+  "python": "3.10.20 (main, Jun 11 2026, 15:17:37) [GCC 14.3.0]",
+  "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31",
+  "executable": "/home/ubuntu/.conda/envs/llmtrain310/bin/python",
+  "packages_count": 188,
+  "scope": "observed source environment, no environment directory copied",
+  "recorded_at": 1797233659.6523223
+}

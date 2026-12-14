@@ -1,0 +1,21 @@
+GPU check: [(1, True, 99)]; idle streak={1: 0}
+GPU check: [(1, True, 100)]; idle streak={1: 0}
+GPU check: [(1, True, 100)]; idle streak={1: 0}
+GPU check: [(1, True, 100)]; idle streak={1: 0}
+GPU check: [(1, True, 100)]; idle streak={1: 0}
+GPU check: [(1, True, 100)]; idle streak={1: 0}
+GPU check: [(1, True, 100)]; idle streak={1: 0}
+GPU check: [(1, True, 100)]; idle streak={1: 0}
+GPU check: [(1, True, 100)]; idle streak={1: 0}
+GPU check: [(1, True, 100)]; idle streak={1: 0}
+GPU check: [(1, True, 100)]; idle streak={1: 0}
+GPU check: [(1, True, 100)]; idle streak={1: 0}
+GPU check: [(1, True, 100)]; idle streak={1: 0}
+GPU check: [(1, True, 100)]; idle streak={1: 0}
+GPU check: [(1, True, 100)]; idle streak={1: 0}
+Stop requested: draining committed attempts before export.
+GPU check: [(1, True, 100)]; idle streak={1: 0}
+{
+  "state": "waiting_interrupted",
+  "complete": false
+}

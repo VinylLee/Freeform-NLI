@@ -1,0 +1,34 @@
+{
+  "state": "stopped_for_migration",
+  "user_requested": true,
+  "processes": {
+    "2806857": "exited",
+    "2807558": "exited"
+  },
+  "databases": {
+    "runs/user_pilot_v1/rte/state.sqlite": {
+      "calls": [],
+      "integrity_check": "ok",
+      "checkpoint": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "runs/user_pilot_v1/snli/state.sqlite": {
+      "calls": [],
+      "integrity_check": "ok",
+      "checkpoint": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "real_gpu_inference_started": false,
+  "updated_at": 1797233500.564046
+}

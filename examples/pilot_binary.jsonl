@@ -1,0 +1,3 @@
+{"id":"binary-1","premise":"Lena put three apples into a blue basket on the kitchen table.","hypothesis":"Lena put apples into a basket.","label":"entailment"}
+{"id":"binary-2","premise":"The museum is closed to visitors every Monday.","hypothesis":"Visitors cannot enter the museum on Mondays.","label":"entailment"}
+{"id":"binary-3","premise":"A cyclist wearing a yellow helmet stopped at a red traffic light.","hypothesis":"The cyclist is wearing a helmet.","label":"entailment"}

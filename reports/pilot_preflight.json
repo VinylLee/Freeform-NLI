@@ -1,0 +1,69 @@
+{
+  "dry_run": true,
+  "jobs": [
+    {
+      "id": "snli",
+      "source_rows": 3,
+      "valid_rows": 3,
+      "unique_premises": 3,
+      "invalid_reasons": {},
+      "duplicate_premise_rows": 0,
+      "gold_hypotheses": 2,
+      "class_targets": {
+        "entailment": 6,
+        "neutral": 6,
+        "contradiction": 6
+      },
+      "synthetic_target": 18,
+      "target_total": 21,
+      "original_count": 3,
+      "original_labeled_count": 2,
+      "original_unlabeled_count": 1,
+      "original_duplicate_rows": 0,
+      "original_errors": {},
+      "output_label_values": {
+        "entailment": 0,
+        "neutral": 1,
+        "contradiction": 2
+      },
+      "generation_budget": 54,
+      "generation_preview": [
+        {
+          "role": "user",
+          "content": "Task: Generate a single hypothesis sentence for a natural language inference (NLI) pair.\n\nGiven the premise sentence below, write ONE new, grammatically natural English hypothesis sentence that has the target relation \"entailment\" with respect to the premise, using ordinary language understanding and common world knowledge.\n\nRelation definition:\n- entailment: The hypothesis must be true given the premise.\n\nRequirements:\n1. Base the hypothesis directly on the premise. Avoid trivially copying the premise verbatim; express the relation naturally and use varied wording.\n2. Keep entity identity, time, and scope consistent when they matter. An unstated fact is not automatically false.\n3. Output ONLY the single hypothesis sentence on one line, with no explanations, labels, prefixes, or quotation marks.\n\nExamples:\nPremise: A person in a blue shirt is playing a guitar.\nTarget relation: entailment\nHypothesis: A person is playing a musical instrument.\n\nNow generate for the following input:\nPremise: A group of people riding a yellow roller coaster.\nTarget relation: entailment\nHypothesis:"
+        }
+      ]
+    },
+    {
+      "id": "rte",
+      "source_rows": 3,
+      "valid_rows": 3,
+      "unique_premises": 3,
+      "invalid_reasons": {},
+      "duplicate_premise_rows": 0,
+      "gold_hypotheses": 3,
+      "class_targets": {
+        "entailment": 6,
+        "not_entailment": 6
+      },
+      "synthetic_target": 12,
+      "target_total": 15,
+      "original_count": 3,
+      "original_labeled_count": 3,
+      "original_unlabeled_count": 0,
+      "original_duplicate_rows": 0,
+      "original_errors": {},
+      "output_label_values": {
+        "entailment": 0,
+        "not_entailment": 1
+      },
+      "generation_budget": 36,
+      "generation_preview": [
+        {
+          "role": "user",
+          "content": "Task: Generate a single hypothesis sentence for a natural language inference (NLI) pair.\n\nGiven the premise sentence below, write ONE new, grammatically natural English hypothesis sentence that has the target relation \"entailment\" with respect to the premise, using ordinary language understanding and common world knowledge.\n\nRelation definition:\n- entailment: The hypothesis must be true given the premise.\n\nRequirements:\n1. Base the hypothesis directly on the premise. Avoid trivially copying the premise verbatim; express the relation naturally and use varied wording.\n2. Keep entity identity, time, and scope consistent when they matter. An unstated fact is not automatically false.\n3. Output ONLY the single hypothesis sentence on one line, with no explanations, labels, prefixes, or quotation marks.\n\nExamples:\nPremise: A person in a blue shirt is playing a guitar.\nTarget relation: entailment\nHypothesis: A person is playing a musical instrument.\n\nNow generate for the following input:\nPremise: No Weapons of Mass Destruction Found in Iraq Yet.\nTarget relation: entailment\nHypothesis:"
+        }
+      ]
+    }
+  ]
+}

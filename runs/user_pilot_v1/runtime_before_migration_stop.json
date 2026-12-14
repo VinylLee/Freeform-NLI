@@ -1,0 +1,18 @@
+{
+  "state": "waiting_for_gpu",
+  "gpus": [
+    {
+      "index": 1,
+      "uuid": "GPU-d5e96435-bb72-7020-0ddb-877559e5657a",
+      "name": "NVIDIA A40",
+      "free_mib": 26987,
+      "utilization": 100,
+      "has_compute_process": true
+    }
+  ],
+  "consecutive_idle_checks": {
+    "1": 0
+  },
+  "updated_at": 1797233387.7020886,
+  "pid": 2807558
+}

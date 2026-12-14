@@ -1,0 +1,3 @@
+{"key":"herceptin can be used to treat breast cancer.","sources":[{"file":"/home/ubuntu/MetTrain_baseline/Freeform/runs/user_pilot_inputs_v1/rte_labeled.jsonl","row":3}]}
+{"key":"pope benedict xvi is the new leader of the roman catholic church.","sources":[{"file":"/home/ubuntu/MetTrain_baseline/Freeform/runs/user_pilot_inputs_v1/rte_labeled.jsonl","row":2}]}
+{"key":"weapons of mass destruction found in iraq.","sources":[{"file":"/home/ubuntu/MetTrain_baseline/Freeform/runs/user_pilot_inputs_v1/rte_labeled.jsonl","row":1}]}

@@ -1,0 +1,10 @@
+{
+  "driver_pid": 2806857,
+  "output": "/home/ubuntu/MetTrain_baseline/Freeform/runs/user_pilot_v1",
+  "log": "/home/ubuntu/MetTrain_baseline/Freeform/runs/user_pilot_v1_launcher.log",
+  "gpu_indices": [
+    1
+  ],
+  "scope": "small user-data pilot with real SIGINT and resume; wait until GPU1 idle",
+  "started_at": 1797232781.9055052
+}

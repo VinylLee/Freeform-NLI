@@ -1,0 +1,8 @@
+{
+  "state": "stopped_for_migration",
+  "previous_state": "waiting_for_gpu",
+  "previous_pid": 2807558,
+  "user_requested": true,
+  "real_gpu_inference_started": false,
+  "updated_at": 1797233659.654616
+}

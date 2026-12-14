@@ -1,0 +1,54 @@
+{
+  "config": {
+    "reference_files": [],
+    "target_total": null,
+    "per_label": 2,
+    "seed": 42,
+    "label_map": {
+      "0": "entailment",
+      "1": "not_entailment"
+    },
+    "id": "rte",
+    "mode": "binary",
+    "inputs": [
+      {
+        "path": "/home/ubuntu/MetTrain_baseline/Freeform/runs/user_pilot_inputs_v1/rte_labeled.jsonl",
+        "role": "labeled"
+      }
+    ]
+  },
+  "preparation": {
+    "source_rows": 3,
+    "valid_rows": 3,
+    "unique_premises": 3,
+    "invalid_reasons": {},
+    "duplicate_premise_rows": 0,
+    "gold_hypotheses": 3,
+    "class_targets": {
+      "entailment": 6,
+      "not_entailment": 6
+    },
+    "synthetic_target": 12,
+    "target_total": 15,
+    "original_count": 3,
+    "original_labeled_count": 3,
+    "original_unlabeled_count": 0,
+    "original_duplicate_rows": 0,
+    "original_errors": {},
+    "output_label_values": {
+      "entailment": 0,
+      "not_entailment": 1
+    },
+    "generation_budget": 36
+  },
+  "source_hashes": {
+    "/home/ubuntu/MetTrain_baseline/Freeform/runs/user_pilot_inputs_v1/rte_labeled.jsonl": "6322aa97d4cdfbdadbdd35bf0d048903dcbc2deb2520845a3da2e60eef00e539"
+  },
+  "prepared_hashes": {
+    "premises.jsonl": "346494fbd94c0e8226a2bcd81392b7f41d5c56a1be60c20ea2b6cac0e324a678",
+    "source_rows.jsonl": "57ff558dfe7e4fead95a74053c01587343a3f8bae742b8dcb42323e56edee8f3",
+    "gold_hypotheses.jsonl": "a46c9cbdf77cba47b13d557c9207afeb3d1bc2fd7c4f957b166b2dbb5bb8678b",
+    "reference_audit.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "originals.jsonl": "6322aa97d4cdfbdadbdd35bf0d048903dcbc2deb2520845a3da2e60eef00e539"
+  }
+}

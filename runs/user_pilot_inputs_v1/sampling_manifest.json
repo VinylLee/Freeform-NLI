@@ -1,0 +1,41 @@
+{
+  "selection": "first physical rows; engineering pilot only",
+  "files": [
+    {
+      "source": "/home/ubuntu/MetTrain_baseline/Freeform/data/snli/labeled_data.json",
+      "source_sha256": "441e72a3c2499cf896e699d541e1e772d2ae77075605516b88f8a00bc90c646e",
+      "source_indices": [
+        1,
+        2
+      ],
+      "output": "/home/ubuntu/MetTrain_baseline/Freeform/runs/user_pilot_inputs_v1/snli_labeled.jsonl",
+      "output_sha256": "d75b97c77e3638bbc04b4bf9d7ca8b354c813d0fa86df526f616e68c4f45bcff",
+      "role": "labeled",
+      "rows": 2
+    },
+    {
+      "source": "/home/ubuntu/MetTrain_baseline/Freeform/data/snli/unlabeled_data.json",
+      "source_sha256": "1e5e75f6613d811310ad5696571f94f704fa5e30e2c15a77e84ea91ecd1bf259",
+      "source_indices": [
+        1
+      ],
+      "output": "/home/ubuntu/MetTrain_baseline/Freeform/runs/user_pilot_inputs_v1/snli_unlabeled.jsonl",
+      "output_sha256": "010bf0bc49ce6831fd0063fffe89d6ae503e2eee2329c3ee0ced61a029d6c3c1",
+      "role": "unlabeled",
+      "rows": 1
+    },
+    {
+      "source": "/home/ubuntu/MetTrain_baseline/Freeform/data/rte/labeled_data.json",
+      "source_sha256": "6f071324141a05768da9b057be2482b9fd8ea00363c80adeaf39151738c9bb14",
+      "source_indices": [
+        1,
+        2,
+        3
+      ],
+      "output": "/home/ubuntu/MetTrain_baseline/Freeform/runs/user_pilot_inputs_v1/rte_labeled.jsonl",
+      "output_sha256": "6322aa97d4cdfbdadbdd35bf0d048903dcbc2deb2520845a3da2e60eef00e539",
+      "role": "labeled",
+      "rows": 3
+    }
+  ]
+}

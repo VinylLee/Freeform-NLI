@@ -1,0 +1,378 @@
+{
+  "schema_version": 1,
+  "scope": "all stable project files, including current stopped run snapshots",
+  "repository": "https://github.com/VinylLee/Freeform-NLI",
+  "visibility": "public",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 60,
+      "sha256": "2463c2db183b5b0a6caa9c3dbeedeb402e4a8e3e42334fd45be8063fae95c3ca"
+    },
+    {
+      "path": "MIGRATION.md",
+      "bytes": 5280,
+      "sha256": "021c416256956c3ab65f63b7e3ce1ba292262200efeee7be9b6fdd8c4ad78f17"
+    },
+    {
+      "path": "README.md",
+      "bytes": 11329,
+      "sha256": "731141398bc5a26a4d1ade9e291e4c8a0d13fae8662e7b312a29922296497896"
+    },
+    {
+      "path": "configs/datasets.json",
+      "bytes": 1217,
+      "sha256": "c81361edb12eecf5329537bb4da7316baa61a00cc1d2b804714d1c7b5cb42084"
+    },
+    {
+      "path": "data/mnli/labeled_data.json",
+      "bytes": 600684,
+      "sha256": "0e00e4efcd5e05cdbf95ac1d1bf466f436af7a1ef3a6ca7a91a730062f1d9f9f"
+    },
+    {
+      "path": "data/mnli/unlabeled_data.json",
+      "bytes": 716139,
+      "sha256": "ef4ecde51d09a86a11c38849f7bfa2722969f910b1cef3acbafce5f3c328368e"
+    },
+    {
+      "path": "data/rte/labeled_data.json",
+      "bytes": 872669,
+      "sha256": "6f071324141a05768da9b057be2482b9fd8ea00363c80adeaf39151738c9bb14"
+    },
+    {
+      "path": "data/sick/labeled_data.json",
+      "bytes": 919647,
+      "sha256": "da09388ca8cb31d7729dc256a5b56b695475dd7598cae964ece63e5374005994"
+    },
+    {
+      "path": "data/snli/labeled_data.json",
+      "bytes": 442539,
+      "sha256": "441e72a3c2499cf896e699d541e1e772d2ae77075605516b88f8a00bc90c646e"
+    },
+    {
+      "path": "data/snli/unlabeled_data.json",
+      "bytes": 502734,
+      "sha256": "1e5e75f6613d811310ad5696571f94f704fa5e30e2c15a77e84ea91ecd1bf259"
+    },
+    {
+      "path": "environment/observed-packages.txt",
+      "bytes": 3564,
+      "sha256": "daddbc458f465b303b042308262d7251b52d752e6256aa2b3f3b93c85ee3d625"
+    },
+    {
+      "path": "environment/source_environment.json",
+      "bytes": 337,
+      "sha256": "dee4db84513693eb5e3eb16fffe8b71937d8bb6c0defaf5f2abfbe4d71891ef0"
+    },
+    {
+      "path": "environment/source_model_identity.json",
+      "bytes": 1660,
+      "sha256": "bd6a0aff8b6a400291878f551ef40a89ad3c7c7de0eb3c8045787ac294099936"
+    },
+    {
+      "path": "examples/pilot_binary.jsonl",
+      "bytes": 483,
+      "sha256": "92408a839a1526be4a70ddb3b31e58d86f0ac2c27a4517c47ecf2be50b0ca92a"
+    },
+    {
+      "path": "examples/pilot_jobs.json",
+      "bytes": 226,
+      "sha256": "82cc497d0c5ce1d997bec955d59c0d9404ea4c486f6efb27d9d5aa1014953a39"
+    },
+    {
+      "path": "examples/pilot_three_way.jsonl",
+      "bytes": 477,
+      "sha256": "aef237f02cfe151f5b7f73fc78060942577e453fc1dd8d9fae4c1ad7d2fda870"
+    },
+    {
+      "path": "freeform_nli/__init__.py",
+      "bytes": 95,
+      "sha256": "da08303a5da22076ab0c593bd91f347df6ada8b508d9047efbfd05cc2256305e"
+    },
+    {
+      "path": "freeform_nli/audit.py",
+      "bytes": 11253,
+      "sha256": "57e1da32125d76bd4f1df429ad52cb92619d0d1d19a788060b6be63be92ee5c3"
+    },
+    {
+      "path": "freeform_nli/cli.py",
+      "bytes": 15698,
+      "sha256": "c65904b631625ad119005c85248523453e09485bdf754f72517b335f49b32c45"
+    },
+    {
+      "path": "freeform_nli/data.py",
+      "bytes": 13336,
+      "sha256": "4dcb9caf34c98e93b619553fb95667b295304c30c6a114b75450df630a07291d"
+    },
+    {
+      "path": "freeform_nli/engine.py",
+      "bytes": 5089,
+      "sha256": "a7319cbadd48dca0aeb5a48d602e8832502c433e77c2e7887f85ed8f559c0db2"
+    },
+    {
+      "path": "freeform_nli/model.py",
+      "bytes": 6859,
+      "sha256": "b94536ab538f051a8f4d809088586d06a128d986768b55a0c69b30ee34d25d68"
+    },
+    {
+      "path": "freeform_nli/prompts.py",
+      "bytes": 4785,
+      "sha256": "f72016cef6ba8a28075ce60d2d65eaf0ad5bdeb572ac68b82e87a464bace3cd7"
+    },
+    {
+      "path": "freeform_nli/store.py",
+      "bytes": 19035,
+      "sha256": "7d3e087058470f1fef643ee33cbdcb805dff579e462964d8898621967c39c713"
+    },
+    {
+      "path": "generate_nli.py",
+      "bytes": 185,
+      "sha256": "e29d209d45b584083907673149dedefacef87dfbad6d7a22e47fa6601ff303da"
+    },
+    {
+      "path": "reports/cpu_tests.xml",
+      "bytes": 7716,
+      "sha256": "b20bce379de03ddb7beae220c56a6a7624835b45ac85bd676656f9b468d3bb49"
+    },
+    {
+      "path": "reports/input_inventory.json",
+      "bytes": 5394,
+      "sha256": "49cd9f88de82d54ca59b96baf674e375107fb5e1fd883a6071afc30760c74734"
+    },
+    {
+      "path": "reports/migration_pause.json",
+      "bytes": 612,
+      "sha256": "2719d717acf748363e62732a274b68aafa1610262125e237e80d62862369da0b"
+    },
+    {
+      "path": "reports/migration_readiness.json",
+      "bytes": 362,
+      "sha256": "471400ee1804eb4517d7f0d5c279318d05ee2f8f20404a14ee2203a0c5fe2465"
+    },
+    {
+      "path": "reports/migration_tests.xml",
+      "bytes": 7718,
+      "sha256": "a56f61e4a2839d7edffadb8bea5a1bf6ffbd7c132a04951fd6a4bfff6c819a3c"
+    },
+    {
+      "path": "reports/pilot_preflight.json",
+      "bytes": 3785,
+      "sha256": "adbd5fff85a28cc3db2a4f001b439266e9da9e28274d7262bfc3af6c55fe2914"
+    },
+    {
+      "path": "requirements-dev.txt",
+      "bytes": 34,
+      "sha256": "1438527233ce7beb1cdf4a046b8b5d38f140bd77217ef4df17d5592989d3ec15"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 308,
+      "sha256": "232b65191b12968be88e343c57051148a43020ec050592f0f24afff67be5d795"
+    },
+    {
+      "path": "runs/pilot_launcher.json",
+      "bytes": 338,
+      "sha256": "2184f6d93678198c9f2a4bf2e7ff8cad37f271ffbcecf405efd4e10366041455"
+    },
+    {
+      "path": "runs/user_pilot_inputs_v1/jobs.json",
+      "bytes": 732,
+      "sha256": "6867605f63c295c693be620fd1eb20d8d497b87153d13ed1fc0caf1a6c79cf47"
+    },
+    {
+      "path": "runs/user_pilot_inputs_v1/rte_labeled.jsonl",
+      "bytes": 941,
+      "sha256": "6322aa97d4cdfbdadbdd35bf0d048903dcbc2deb2520845a3da2e60eef00e539"
+    },
+    {
+      "path": "runs/user_pilot_inputs_v1/sampling_manifest.json",
+      "bytes": 1535,
+      "sha256": "e3e8787c1f547f564b9fe46af2a626c58a385cdcc57c9bfb2ca6b7e6e6f76ed3"
+    },
+    {
+      "path": "runs/user_pilot_inputs_v1/snli_labeled.jsonl",
+      "bytes": 403,
+      "sha256": "d75b97c77e3638bbc04b4bf9d7ca8b354c813d0fa86df526f616e68c4f45bcff"
+    },
+    {
+      "path": "runs/user_pilot_inputs_v1/snli_unlabeled.jsonl",
+      "bytes": 321,
+      "sha256": "010bf0bc49ce6831fd0063fffe89d6ae503e2eee2329c3ee0ced61a029d6c3c1"
+    },
+    {
+      "path": "runs/user_pilot_v1/coordinator.lock",
+      "bytes": 8,
+      "sha256": "59bd3f7dedba82d4d2fafa4ac4f7a8cdb0a4f6c1d28e9fe72758a5da464268c1"
+    },
+    {
+      "path": "runs/user_pilot_v1/identity.sha256",
+      "bytes": 65,
+      "sha256": "b50f6edf64f99a75189e511f55f011a97973204bd74b0fc5dadfb21c2d31a86c"
+    },
+    {
+      "path": "runs/user_pilot_v1/manifest.json",
+      "bytes": 3494,
+      "sha256": "f20cb3b0089801e2a38cc90b1eb700157a792eb7700dc1893429ab61a623fd58"
+    },
+    {
+      "path": "runs/user_pilot_v1/pilot_first.log",
+      "bytes": 884,
+      "sha256": "4bd465ed72e446dbd2fef07ae4e9a7af6c54a79a60384039296e321ce64f4ea3"
+    },
+    {
+      "path": "runs/user_pilot_v1/rte/accepted.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "runs/user_pilot_v1/rte/combined.jsonl",
+      "bytes": 941,
+      "sha256": "6322aa97d4cdfbdadbdd35bf0d048903dcbc2deb2520845a3da2e60eef00e539"
+    },
+    {
+      "path": "runs/user_pilot_v1/rte/gold_hypotheses.jsonl",
+      "bytes": 530,
+      "sha256": "a46c9cbdf77cba47b13d557c9207afeb3d1bc2fd7c4f957b166b2dbb5bb8678b"
+    },
+    {
+      "path": "runs/user_pilot_v1/rte/manifest.json",
+      "bytes": 1652,
+      "sha256": "a7f70c46a0e8b5306f774b03e7ea9e48829a73c75cfb7818c81ad0965a209d35"
+    },
+    {
+      "path": "runs/user_pilot_v1/rte/originals.jsonl",
+      "bytes": 941,
+      "sha256": "6322aa97d4cdfbdadbdd35bf0d048903dcbc2deb2520845a3da2e60eef00e539"
+    },
+    {
+      "path": "runs/user_pilot_v1/rte/premises.jsonl",
+      "bytes": 1338,
+      "sha256": "346494fbd94c0e8226a2bcd81392b7f41d5c56a1be60c20ea2b6cac0e324a678"
+    },
+    {
+      "path": "runs/user_pilot_v1/rte/reference_audit.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "runs/user_pilot_v1/rte/rejected.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "runs/user_pilot_v1/rte/source_rows.jsonl",
+      "bytes": 2803,
+      "sha256": "57ff558dfe7e4fead95a74053c01587343a3f8bae742b8dcb42323e56edee8f3"
+    },
+    {
+      "path": "runs/user_pilot_v1/rte/state.sqlite",
+      "bytes": 40960,
+      "sha256": "f5d824bcf41326c23c7a82730d9cb8dd01d61120e6f5e470a8e4546061220069"
+    },
+    {
+      "path": "runs/user_pilot_v1/rte/stats.json",
+      "bytes": 1168,
+      "sha256": "c8403bdc72dba6e4986b06fcfd65272bd4fc15523285d81a4f2fd51a7db172e6"
+    },
+    {
+      "path": "runs/user_pilot_v1/runtime.json",
+      "bytes": 205,
+      "sha256": "02e3c0885cab6cefbd6e4d3ff0b1af9af85180694acfdb92d4dcd119169257ae"
+    },
+    {
+      "path": "runs/user_pilot_v1/runtime_before_migration_stop.json",
+      "bytes": 352,
+      "sha256": "faa27824f0215892b407c2236b9e74e4bc701389a70935e9849eeea256fc8221"
+    },
+    {
+      "path": "runs/user_pilot_v1/snli/accepted.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "runs/user_pilot_v1/snli/combined.jsonl",
+      "bytes": 724,
+      "sha256": "2075c6d114acc3d052b5cda65f31ef0e8581e467d884db0439d21aaa961e3106"
+    },
+    {
+      "path": "runs/user_pilot_v1/snli/gold_hypotheses.jsonl",
+      "bytes": 333,
+      "sha256": "413e1bf43b0d6656acaa7a333815c24765cf2665da6dd5648de0f91298c7fd27"
+    },
+    {
+      "path": "runs/user_pilot_v1/snli/manifest.json",
+      "bytes": 2030,
+      "sha256": "6949f1116f479c10f5e63e89a7a2a9788a86f5f599b3ed9b34d30cfcee07ef8e"
+    },
+    {
+      "path": "runs/user_pilot_v1/snli/originals.jsonl",
+      "bytes": 724,
+      "sha256": "2075c6d114acc3d052b5cda65f31ef0e8581e467d884db0439d21aaa961e3106"
+    },
+    {
+      "path": "runs/user_pilot_v1/snli/premises.jsonl",
+      "bytes": 1129,
+      "sha256": "e9056c59685824ff192adb80417c6451c6930526488d6457bd2210fab868c4db"
+    },
+    {
+      "path": "runs/user_pilot_v1/snli/reference_audit.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "runs/user_pilot_v1/snli/rejected.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "runs/user_pilot_v1/snli/source_rows.jsonl",
+      "bytes": 2376,
+      "sha256": "435962b4402ea8e651072e344589767e3dc96bce9fd72ac0a69326176deb4f3e"
+    },
+    {
+      "path": "runs/user_pilot_v1/snli/state.sqlite",
+      "bytes": 40960,
+      "sha256": "33f303b639bd5db3a9a032f89a490526e57635a399b76fa6bfd90f0f8e42fa7c"
+    },
+    {
+      "path": "runs/user_pilot_v1/snli/stats.json",
+      "bytes": 1237,
+      "sha256": "4fe1c2b72474d5aa347d9d6c0aa008bbf304943cf0047d0e99ac93a6ecb8c738"
+    },
+    {
+      "path": "runs/user_pilot_v1_driver.json",
+      "bytes": 81,
+      "sha256": "02341cfd202dd1906792a8eef31531f31c43334b232df940c77f4e35dcd61bb0"
+    },
+    {
+      "path": "runs/user_pilot_v1_launcher.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "scripts/build_data_pilot.py",
+      "bytes": 2217,
+      "sha256": "0db40b85d31d1b64c7decedd3ffce9f41fe89950e083bd897c9f67e1c682cd19"
+    },
+    {
+      "path": "scripts/run_pilot.py",
+      "bytes": 6324,
+      "sha256": "230ff2f5895a4d2931f90581ec7d1a2c43cdea19fafb5d91dcc72966f93971c2"
+    },
+    {
+      "path": "tests/test_freeform.py",
+      "bytes": 17365,
+      "sha256": "ab3f827841b9378c813efc7d60c713067b95096cf0f413219a7ceb7ba81059e3"
+    }
+  ],
+  "file_count_excluding_this_manifest": 72,
+  "bytes_excluding_this_manifest": 4316420,
+  "manifest_excludes_itself": true,
+  "excluded_transient_files": [],
+  "external_resources_not_in_project": [
+    "Gemma-3-4B model weights",
+    "llmtrain310 environment directory"
+  ],
+  "credential_pattern_findings": [],
+  "created_at": 1797233779.0492315
+}

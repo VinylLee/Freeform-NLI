@@ -1,0 +1,62 @@
+{
+  "config": {
+    "reference_files": [],
+    "target_total": null,
+    "per_label": 2,
+    "seed": 42,
+    "label_map": {
+      "0": "entailment",
+      "1": "neutral",
+      "2": "contradiction"
+    },
+    "id": "snli",
+    "mode": "three_way",
+    "inputs": [
+      {
+        "path": "/home/ubuntu/MetTrain_baseline/Freeform/runs/user_pilot_inputs_v1/snli_labeled.jsonl",
+        "role": "labeled"
+      },
+      {
+        "path": "/home/ubuntu/MetTrain_baseline/Freeform/runs/user_pilot_inputs_v1/snli_unlabeled.jsonl",
+        "role": "unlabeled"
+      }
+    ]
+  },
+  "preparation": {
+    "source_rows": 3,
+    "valid_rows": 3,
+    "unique_premises": 3,
+    "invalid_reasons": {},
+    "duplicate_premise_rows": 0,
+    "gold_hypotheses": 2,
+    "class_targets": {
+      "entailment": 6,
+      "neutral": 6,
+      "contradiction": 6
+    },
+    "synthetic_target": 18,
+    "target_total": 21,
+    "original_count": 3,
+    "original_labeled_count": 2,
+    "original_unlabeled_count": 1,
+    "original_duplicate_rows": 0,
+    "original_errors": {},
+    "output_label_values": {
+      "entailment": 0,
+      "neutral": 1,
+      "contradiction": 2
+    },
+    "generation_budget": 54
+  },
+  "source_hashes": {
+    "/home/ubuntu/MetTrain_baseline/Freeform/runs/user_pilot_inputs_v1/snli_labeled.jsonl": "d75b97c77e3638bbc04b4bf9d7ca8b354c813d0fa86df526f616e68c4f45bcff",
+    "/home/ubuntu/MetTrain_baseline/Freeform/runs/user_pilot_inputs_v1/snli_unlabeled.jsonl": "010bf0bc49ce6831fd0063fffe89d6ae503e2eee2329c3ee0ced61a029d6c3c1"
+  },
+  "prepared_hashes": {
+    "premises.jsonl": "e9056c59685824ff192adb80417c6451c6930526488d6457bd2210fab868c4db",
+    "source_rows.jsonl": "435962b4402ea8e651072e344589767e3dc96bce9fd72ac0a69326176deb4f3e",
+    "gold_hypotheses.jsonl": "413e1bf43b0d6656acaa7a333815c24765cf2665da6dd5648de0f91298c7fd27",
+    "reference_audit.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "originals.jsonl": "2075c6d114acc3d052b5cda65f31ef0e8581e467d884db0439d21aaa961e3106"
+  }
+}

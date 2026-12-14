@@ -1,0 +1,54 @@
+{
+  "dataset_id": "snli",
+  "source_rows": 3,
+  "valid_rows": 3,
+  "unique_premises": 3,
+  "invalid_reasons": {},
+  "duplicate_premise_rows": 0,
+  "gold_hypotheses": 2,
+  "class_targets": {
+    "entailment": 6,
+    "neutral": 6,
+    "contradiction": 6
+  },
+  "synthetic_target": 18,
+  "target_total": 21,
+  "original_count": 3,
+  "original_labeled_count": 2,
+  "original_unlabeled_count": 1,
+  "original_duplicate_rows": 0,
+  "original_errors": {},
+  "output_label_values": {
+    "entailment": 0,
+    "neutral": 1,
+    "contradiction": 2
+  },
+  "generation_budget": 54,
+  "state": "prepared",
+  "generation_attempts": 0,
+  "generation_responses": 0,
+  "verification_calls": 0,
+  "accepted": 0,
+  "accepted_by_label": {
+    "entailment": 0,
+    "neutral": 0,
+    "contradiction": 0
+  },
+  "final_rows": 3,
+  "rejected": 0,
+  "attempt_statuses": {},
+  "call_statuses": {},
+  "rejection_and_error_reasons": {},
+  "acceptance_rate_per_generation_attempt": null,
+  "acceptance_rate_per_generation_response": null,
+  "shortfall_by_label": {
+    "entailment": 6,
+    "neutral": 6,
+    "contradiction": 6
+  },
+  "target_met": false,
+  "execution_complete": false,
+  "termination_reason": "prepared",
+  "tokens": {},
+  "call_window_seconds": 0
+}

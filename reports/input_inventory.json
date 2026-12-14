@@ -1,0 +1,150 @@
+{
+  "scope": "CPU input inventory and preservation audit; no model generation",
+  "engineering_verified": true,
+  "jobs": [
+    {
+      "id": "mnli",
+      "source_hashes": {
+        "/home/ubuntu/MetTrain_baseline/Freeform/data/mnli/labeled_data.json": "0e00e4efcd5e05cdbf95ac1d1bf466f436af7a1ef3a6ca7a91a730062f1d9f9f",
+        "/home/ubuntu/MetTrain_baseline/Freeform/data/mnli/unlabeled_data.json": "ef4ecde51d09a86a11c38849f7bfa2722969f910b1cef3acbafce5f3c328368e"
+      },
+      "summary": {
+        "source_rows": 4006,
+        "valid_rows": 4006,
+        "unique_premises": 3952,
+        "invalid_reasons": {},
+        "duplicate_premise_rows": 54,
+        "gold_hypotheses": 2001,
+        "class_targets": {
+          "entailment": 39520,
+          "neutral": 39520,
+          "contradiction": 39520
+        },
+        "synthetic_target": 118560,
+        "target_total": 122551,
+        "original_count": 3991,
+        "original_labeled_count": 2003,
+        "original_unlabeled_count": 1988,
+        "original_duplicate_rows": 15,
+        "original_errors": {},
+        "output_label_values": {
+          "entailment": 0,
+          "neutral": 1,
+          "contradiction": 2
+        },
+        "generation_budget": 355680
+      },
+      "raw_original_field_values_preserved": true
+    },
+    {
+      "id": "rte",
+      "source_hashes": {
+        "/home/ubuntu/MetTrain_baseline/Freeform/data/rte/labeled_data.json": "6f071324141a05768da9b057be2482b9fd8ea00363c80adeaf39151738c9bb14"
+      },
+      "summary": {
+        "source_rows": 2001,
+        "valid_rows": 2001,
+        "unique_premises": 1929,
+        "invalid_reasons": {},
+        "duplicate_premise_rows": 72,
+        "gold_hypotheses": 1755,
+        "class_targets": {
+          "entailment": 19290,
+          "not_entailment": 19290
+        },
+        "synthetic_target": 38580,
+        "target_total": 40580,
+        "original_count": 2000,
+        "original_labeled_count": 2000,
+        "original_unlabeled_count": 0,
+        "original_duplicate_rows": 1,
+        "original_errors": {},
+        "output_label_values": {
+          "entailment": 0,
+          "not_entailment": 1
+        },
+        "generation_budget": 115740
+      },
+      "raw_original_field_values_preserved": true
+    },
+    {
+      "id": "sick",
+      "source_hashes": {
+        "/home/ubuntu/MetTrain_baseline/Freeform/data/sick/labeled_data.json": "da09388ca8cb31d7729dc256a5b56b695475dd7598cae964ece63e5374005994"
+      },
+      "summary": {
+        "source_rows": 4439,
+        "valid_rows": 4439,
+        "unique_premises": 3134,
+        "invalid_reasons": {},
+        "duplicate_premise_rows": 1305,
+        "gold_hypotheses": 3124,
+        "class_targets": {
+          "entailment": 31340,
+          "neutral": 31340,
+          "contradiction": 31340
+        },
+        "synthetic_target": 94020,
+        "target_total": 98459,
+        "original_count": 4439,
+        "original_labeled_count": 4439,
+        "original_unlabeled_count": 0,
+        "original_duplicate_rows": 0,
+        "original_errors": {},
+        "output_label_values": {
+          "entailment": 0,
+          "neutral": 1,
+          "contradiction": 2
+        },
+        "generation_budget": 282060
+      },
+      "raw_original_field_values_preserved": true
+    },
+    {
+      "id": "snli",
+      "source_hashes": {
+        "/home/ubuntu/MetTrain_baseline/Freeform/data/snli/labeled_data.json": "441e72a3c2499cf896e699d541e1e772d2ae77075605516b88f8a00bc90c646e",
+        "/home/ubuntu/MetTrain_baseline/Freeform/data/snli/unlabeled_data.json": "1e5e75f6613d811310ad5696571f94f704fa5e30e2c15a77e84ea91ecd1bf259"
+      },
+      "summary": {
+        "source_rows": 4066,
+        "valid_rows": 4066,
+        "unique_premises": 4015,
+        "invalid_reasons": {},
+        "duplicate_premise_rows": 51,
+        "gold_hypotheses": 2023,
+        "class_targets": {
+          "entailment": 40150,
+          "neutral": 40150,
+          "contradiction": 40150
+        },
+        "synthetic_target": 120450,
+        "target_total": 124507,
+        "original_count": 4057,
+        "original_labeled_count": 2033,
+        "original_unlabeled_count": 2024,
+        "original_duplicate_rows": 9,
+        "original_errors": {},
+        "output_label_values": {
+          "entailment": 0,
+          "neutral": 1,
+          "contradiction": 2
+        },
+        "generation_budget": 361350
+      },
+      "raw_original_field_values_preserved": true
+    }
+  ],
+  "code_hashes": {
+    "generate_nli.py": "e29d209d45b584083907673149dedefacef87dfbad6d7a22e47fa6601ff303da",
+    "freeform_nli/__init__.py": "da08303a5da22076ab0c593bd91f347df6ada8b508d9047efbfd05cc2256305e",
+    "freeform_nli/audit.py": "57e1da32125d76bd4f1df429ad52cb92619d0d1d19a788060b6be63be92ee5c3",
+    "freeform_nli/cli.py": "c65904b631625ad119005c85248523453e09485bdf754f72517b335f49b32c45",
+    "freeform_nli/data.py": "4dcb9caf34c98e93b619553fb95667b295304c30c6a114b75450df630a07291d",
+    "freeform_nli/engine.py": "a7319cbadd48dca0aeb5a48d602e8832502c433e77c2e7887f85ed8f559c0db2",
+    "freeform_nli/model.py": "b94536ab538f051a8f4d809088586d06a128d986768b55a0c69b30ee34d25d68",
+    "freeform_nli/prompts.py": "f72016cef6ba8a28075ce60d2d65eaf0ad5bdeb572ac68b82e87a464bace3cd7",
+    "freeform_nli/store.py": "7d3e087058470f1fef643ee33cbdcb805dff579e462964d8898621967c39c713"
+  },
+  "verified_at": 1797232739.4647384
+}

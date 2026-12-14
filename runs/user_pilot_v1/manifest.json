@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "created_at": 1797232859.9072995,
+  "model": {
+    "name": "google/gemma-3-4b-it",
+    "revision": "093f9f388b31de276ce2de164bdc2081324b9767",
+    "path": "/home/ubuntu/.cache/huggingface/hub/models--google--gemma-3-4b-it/snapshots/093f9f388b31de276ce2de164bdc2081324b9767",
+    "hashes": {
+      "added_tokens.json": "50b2f405ba56a26d4913fd772089992252d7f942123cc0a034d96424221ba946",
+      "chat_template.json": "fe16baf728db49457cde32802cd7efc0ac8a7a9877dbe22fe3322b2d9dc6ccd9",
+      "config.json": "9059f680f4dbd1957f35cb44b9fdd6948f4792db7a7a35ee353ea42e68adf7ff",
+      "generation_config.json": "fd9324becc53c4be610db39e13a613006f09fd6ef71a95fb6320dc33157490a3",
+      "model-00001-of-00002.safetensors": "eb5fd5e97ddd07b56778733e9653c07312529cb00980a318fc3e1c4e3b5a8f1f",
+      "model-00002-of-00002.safetensors": "fdde0e5aa5ced0fa203b3d50f4ab78168b7e3a3e08c6349f5cc9326666e1bb13",
+      "model.safetensors.index.json": "77f4b67de084c31c7bcd373b039908108eee6c6181607e6d53da730e5f0bc659",
+      "preprocessor_config.json": "f688d6bb20c5017601c4011de7ca656da8485b540b05013efdaf986c0fcc918d",
+      "processor_config.json": "3ffd5f11778dc73e2b69b3c00535e4121e1badf7018136263cd17b5b34fbaa53",
+      "special_tokens_map.json": "2f7b0adf4fb469770bb1490e3e35df87b1dc578246c5e7e6fc76ecf33213a397",
+      "tokenizer.json": "4667f2089529e8e7657cfb6d1c19910ae71ff5f28aa7ab2ff2763330affad795",
+      "tokenizer.model": "1299c11d7cf632ef3b4e11937501358ada021bbdf7c47638d13c0ee982f2e79c",
+      "tokenizer_config.json": "bfe25c2735e395407beb78456ea9a6984a1f00d8c16fa04a8b75f2a614cf53e1"
+    },
+    "dtype": "bfloat16"
+  },
+  "code": {
+    "generate_nli.py": "e29d209d45b584083907673149dedefacef87dfbad6d7a22e47fa6601ff303da",
+    "freeform_nli/__init__.py": "da08303a5da22076ab0c593bd91f347df6ada8b508d9047efbfd05cc2256305e",
+    "freeform_nli/audit.py": "57e1da32125d76bd4f1df429ad52cb92619d0d1d19a788060b6be63be92ee5c3",
+    "freeform_nli/cli.py": "c65904b631625ad119005c85248523453e09485bdf754f72517b335f49b32c45",
+    "freeform_nli/data.py": "4dcb9caf34c98e93b619553fb95667b295304c30c6a114b75450df630a07291d",
+    "freeform_nli/engine.py": "a7319cbadd48dca0aeb5a48d602e8832502c433e77c2e7887f85ed8f559c0db2",
+    "freeform_nli/model.py": "b94536ab538f051a8f4d809088586d06a128d986768b55a0c69b30ee34d25d68",
+    "freeform_nli/prompts.py": "f72016cef6ba8a28075ce60d2d65eaf0ad5bdeb572ac68b82e87a464bace3cd7",
+    "freeform_nli/store.py": "7d3e087058470f1fef643ee33cbdcb805dff579e462964d8898621967c39c713"
+  },
+  "prompt_version": "freeform_nli_v1",
+  "generation_parameters": {
+    "do_sample": true,
+    "temperature": 0.75,
+    "top_p": 0.9,
+    "top_k": 0,
+    "max_new_tokens": 128,
+    "num_beams": 1,
+    "repetition_penalty": 1.0
+  },
+  "verification_parameters": {
+    "do_sample": false,
+    "max_new_tokens": 512,
+    "num_beams": 1
+  },
+  "context_length": 8192,
+  "max_hypothesis_words": 80,
+  "attempts_per_slot": 3,
+  "budget_factor": 3,
+  "normalization": "Unicode NFC, whitespace collapse, casefold; exact normalized equality",
+  "gold_scope": "own input and own explicit references",
+  "jobs": [
+    {
+      "id": "snli",
+      "manifest_hash": "609429ed563c896d9538f7329510d4a886e881b2cce364f3e7a40a7681d6316d"
+    },
+    {
+      "id": "rte",
+      "manifest_hash": "48e523ddcc005d84a3081c0e7b8fde1921f0b036c0df2b3defdfb1be3e63bf35"
+    }
+  ],
+  "target_total_semantics": "retained_labeled_originals + retained_unlabeled_originals + accepted_synthetic"
+}

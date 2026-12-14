@@ -1,0 +1,11 @@
+# Python 3.10; versions observed in the existing llmtrain310 environment.
+# Install a suitable PyTorch wheel first; see MIGRATION.md for CUDA 12.4.
+torch==2.6.0
+torchvision==0.21.0
+transformers==4.52.4
+accelerate==1.7.0
+tokenizers==0.21.1
+safetensors==0.8.0
+sentencepiece==0.2.1
+numpy==1.26.4
+Pillow==11.3.0

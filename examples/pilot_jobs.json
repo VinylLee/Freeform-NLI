@@ -1,0 +1,6 @@
+{
+  "jobs": [
+    {"id": "three_way", "input": "pilot_three_way.jsonl", "mode": "three_way", "per_label": 2, "seed": 42},
+    {"id": "binary", "input": "pilot_binary.jsonl", "mode": "binary", "per_label": 2, "seed": 42}
+  ]
+}
